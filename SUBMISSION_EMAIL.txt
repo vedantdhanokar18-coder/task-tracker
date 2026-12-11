@@ -1,0 +1,12 @@
+Subject: Task Tracker – Take-Home Assignment Submission
+
+Hello,
+
+Please find attached my Task Tracker take-home assignment source code. The project contains a React frontend, a FastAPI backend, and PostgreSQL configuration. The README explains how to set up and run the application.
+
+I have included the core task-management features and several optional features in the source code. The project has not yet been deployed online, and I have not included a screenshot claiming a successful run.
+
+Thank you for your time and consideration.
+
+Regards,
+[Your full name]

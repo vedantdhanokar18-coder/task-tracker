@@ -1,0 +1,14 @@
+TASK TRACKER — START HERE
+
+This folder contains the React frontend, FastAPI backend, PostgreSQL setup, and README.
+
+IMPORTANT: The complete application needs a computer with Docker Desktop to run locally. An Android phone can download and share the source ZIP, but cannot run this Docker setup by itself.
+
+To run on a computer:
+1. Extract this ZIP.
+2. Open a terminal in the task-tracker folder.
+3. Run: docker compose up --build
+4. Open http://localhost:5173
+5. Create an account and test the features.
+
+Read README.md for more detail. A genuine screenshot must be captured after the app has been run. Online deployment and GitHub upload have not been completed.

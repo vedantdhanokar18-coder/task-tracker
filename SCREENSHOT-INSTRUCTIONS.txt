@@ -1,0 +1,11 @@
+The assignment requires a screenshot of the working app.
+
+After starting the project with Docker Compose:
+1. Open http://localhost:5173 in your browser.
+2. Sign up or log in.
+3. Add at least one task so the screen shows the app working.
+4. Take a screenshot of the app window.
+5. Save the image in this folder as screenshot.png.
+6. Commit and push it to GitHub with the rest of the project.
+
+Do not use a mockup or an unrelated screenshot. It should show your own running app.
